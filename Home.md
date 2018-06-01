@@ -1,0 +1,3 @@
+Welcome to the blockchain wiki!
+
+https://blog.tokky.io/why-blockchain-technology-makes-sense-for-the-gift-card-industry-28fa688d3ec7
