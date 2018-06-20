@@ -7,3 +7,5 @@ https://www.entrepreneur.com/article/300077
 http://hyperledger-fabric.readthedocs.io/en/release-1.0/getting_started.html
 
 IBM Cloud https://console.bluemix.net/
+
+https://blockchainmagazine.net/next-level-of-gift-card-bundled-with-blockchain/
